@@ -48,7 +48,7 @@ Section 3: Adding a product to the output warehouse – requires checking
 the available space.  <br>
 Section 4: Collection of packages from the output warehouse – requires adequate 
 stock. <br>
-6. List of synchronization objects 
+# 6. List of synchronization objects 
 Depending on the section, I used a different synchronization object 
 In the first section, depending on the number of warehouses per resource, I used 
 the Peterson algorithm (up to two warehouses per resource) and semaphores.
